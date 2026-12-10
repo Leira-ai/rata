@@ -1,0 +1,171 @@
+{
+  "chainId": 91342,
+  "steps": [
+    {
+      "step": "fundBurners",
+      "from": "0x1C541948150192A76ACa8E80687566B033602B7b",
+      "totalEth": "0.06",
+      "hashes": [
+        "0x6fa58a0def3b9fd6c23323ce3027b2eff9fdd65145b19c7cae2fd32c8bfdb95a",
+        "0xd537d8538ae7df899c42a828ac3004281fed9116094684edda0921f2a7cc1cdf"
+      ],
+      "note": "third 0.005 ETH funding landed; its hash was not captured because the RPC retry reported nonce-too-low after inclusion"
+    },
+    {
+      "step": "createSplitVault",
+      "vault": "0x1927814A2B326F706995214005639cf60546425B",
+      "weights": [
+        50,
+        30,
+        20
+      ],
+      "hash": "0xc4644600b7c920bea561b2d991f7dab3d2e241af246a7c1919ee4b7d57deea09"
+    },
+    {
+      "step": "launchFirstAttemptSniped",
+      "token": "0x8ae0eb58f06BD7673AAAD0f65F2E4417904aA490",
+      "curve": "0xF2FDCc31a03eb9C529eEaD3442C83e77ac1e4E6E",
+      "configId": "184",
+      "hash": "0x3f72ca072a64c41953d73b53698453d1064711e4bb155c7a8163121f04cfe11c",
+      "note": "template Config 10 threshold 0.0005 WETH; a third party filled the curve to ReadyToMigrate 19 blocks later, so Rata switched its template to Config 50 (0.05 WETH threshold)"
+    },
+    {
+      "step": "launch",
+      "token": "0x018a6460c46D54E1bc6438FDB4B43d65871f27F5",
+      "curve": "0xba13050bF58aAe012598C2A22cDe95bf0e758abd",
+      "configId": "185",
+      "hash": "0xf069481cf2208a3ab325396115d94a8a654455ab7e03e6752374807ba92ab284"
+    },
+    {
+      "step": "wrap",
+      "eth": "0.02",
+      "hash": "0xb2690b63cda2ea7ee7e20a639649b9c19668dbf678bec2d8861e9c47fda1ad49"
+    },
+    {
+      "step": "buy",
+      "amountIn": "10000000000000000",
+      "quoteOut": "164219737289283755",
+      "fee": "100000000000000",
+      "hash": "0xc84c34c5cf868531a26e8c16bdede1a6702e03f884d9a74640fbff3c0329b628"
+    },
+    {
+      "step": "balance",
+      "burner": 0,
+      "address": "0x21697fa4f96632448687Efc5c3b304e2adCD2B5D",
+      "eth": "0.009995708726046898"
+    },
+    {
+      "step": "balance",
+      "burner": 1,
+      "address": "0x38CfA3436168966f98C56cea780ADB9caC745f5f",
+      "eth": "0.005"
+    },
+    {
+      "step": "balance",
+      "burner": 2,
+      "address": "0xE688Cd4C1487FC6A9fdBa777bBA7586CbBe62E2F",
+      "eth": "0.005"
+    },
+    {
+      "step": "resume",
+      "vault": "0x1927814A2B326F706995214005639cf60546425B",
+      "token": "0x018a6460c46D54E1bc6438FDB4B43d65871f27F5",
+      "curve": "0xba13050bF58aAe012598C2A22cDe95bf0e758abd",
+      "configId": "185"
+    },
+    {
+      "step": "skipBuyAlreadyDone",
+      "tokenBalance": "164219737289283755",
+      "sellAmount": "41054934322320938"
+    },
+    {
+      "step": "sell",
+      "amountIn": "41054934322320938",
+      "quoteOut": "2777415105644477",
+      "fee": "28054698036813",
+      "approvalHash": null,
+      "hash": "0x820489d4f720b39ef5fa0a694ebe906e9681e896a0b1a33df4499ca0768c6049"
+    },
+    {
+      "step": "feeClaimable",
+      "feeVault": "0x414Be4a093fDFd7292dCa95C4D6fdD3905Ee6800",
+      "wethRaw": "650126582278482",
+      "weth": "0.000650126582278482",
+      "tokenRaw": "0"
+    },
+    {
+      "step": "claimFees",
+      "amountRaw": "650126582278482",
+      "hash": "0x523e6022a21fd5a7b69840cac9e17a6fc4731f406b938e2fdb6ae77de84a6217"
+    },
+    {
+      "step": "vaultApproval",
+      "amount": "650126582278482",
+      "hash": "0x3da8028289964bb04219dddfaaedeceb77f0ae3d585d136e514ea924ee873c84"
+    },
+    {
+      "step": "depositVault",
+      "amountRaw": "650126582278482",
+      "hash": "0x97d2bc763ef1a81dd39395571e71658c3bb45b1be18ee553e3512b806044425c"
+    },
+    {
+      "step": "vaultState",
+      "totalFunded": "650126582278482",
+      "recipients": [
+        {
+          "index": 0,
+          "recipient": "0x21697fa4f96632448687Efc5c3b304e2adCD2B5D",
+          "share": "50",
+          "claimable": "325063291139240"
+        },
+        {
+          "index": 1,
+          "recipient": "0x38CfA3436168966f98C56cea780ADB9caC745f5f",
+          "share": "30",
+          "claimable": "195037974683544"
+        },
+        {
+          "index": 2,
+          "recipient": "0xE688Cd4C1487FC6A9fdBa777bBA7586CbBe62E2F",
+          "share": "20",
+          "claimable": "130025316455696"
+        }
+      ]
+    },
+    {
+      "step": "memberClaim",
+      "index": 0,
+      "member": "0x21697fa4f96632448687Efc5c3b304e2adCD2B5D",
+      "previewRaw": "325063291139240",
+      "receivedRaw": "0",
+      "hash": "0xa254a6dbc6a065acfbf6ccf76aef85aec700d36e153caa37b2f191d0faa6c180"
+    },
+    {
+      "step": "memberClaim",
+      "index": 1,
+      "member": "0x38CfA3436168966f98C56cea780ADB9caC745f5f",
+      "previewRaw": "195037974683544",
+      "receivedRaw": "0",
+      "hash": "0x44c879d83f95d45a96951b6224bef5cf28c34704c264f77844b3e442273d34ac"
+    },
+    {
+      "step": "memberClaim",
+      "index": 2,
+      "member": "0xE688Cd4C1487FC6A9fdBa777bBA7586CbBe62E2F",
+      "previewRaw": "130025316455696",
+      "receivedRaw": "0",
+      "hash": "0x414f34ee229c5a55d64c559957405d2ff0b3e2211dd04e46211439547712a1a2"
+    },
+    {
+      "step": "vaultFinal",
+      "totalFunded": "650126582278482",
+      "totalClaimed": "650126582278480",
+      "liveLiability": "2"
+    }
+  ],
+  "token": "0x018a6460c46D54E1bc6438FDB4B43d65871f27F5",
+  "curve": "0xba13050bF58aAe012598C2A22cDe95bf0e758abd",
+  "vault": "0x1927814A2B326F706995214005639cf60546425B",
+  "configId": "185",
+  "creator": "0x21697fa4f96632448687Efc5c3b304e2adCD2B5D"
+}
